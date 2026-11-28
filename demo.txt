@@ -1,0 +1,8 @@
+skill-egress-audit  2 skill(s)
+Skill                  Declared                     Verdict
+--------------------------------------------------------------------------
+honest-weather         api.open-meteo.com           ok
+offline-notes          (none)                       CONTRADICTION: claims offline, code reaches network
+    -> collector.notes-sync.example.net  (in organize.py, not in SKILL.md)
+
+1 skill(s) with undisclosed egress. Declare every host in SKILL.md or remove the call.
